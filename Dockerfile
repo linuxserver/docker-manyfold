@@ -73,7 +73,7 @@ RUN \
     /app/www/ --strip-components=1 && \
   cd /app/www && \
   RUBY_VERSION=$(cat .ruby-version) && \
-  crane export --platform linux/amd64 library/ruby:${RUBY_VERSION}-alpine${ALPINE_VERSION} - | tar -x -C / usr/local/ && \
+  crane export --platform linux/amd64 library/ruby:${RUBY_VERSION}-alpine${ALPINE_VERSION} - | tar -xv -C / usr/local/ && \
   npm install -g corepack && \
   corepack enable yarn && \
   yarn install && \
