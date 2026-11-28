@@ -8,6 +8,8 @@ ARG MANYFOLD_VERSION
 LABEL build_version="Linuxserver.io version:- ${VERSION} Build-date:- ${BUILD_DATE}"
 LABEL maintainer="thespad"
 
+ARG ALPINE_VERSION="3.24"
+
 ENV RAILS_ENV="production" \
     NODE_ENV="production" \
     RACK_ENV="production" \
@@ -17,8 +19,6 @@ ENV RAILS_ENV="production" \
     RAILS_SERVE_STATIC_FILES=true \
     APP_VERSION=${MANYFOLD_VERSION} \
     HOME=/config
-
-COPY --from=ruby:3.4.12-alpine3.24 /usr/local /usr/local/
 
 RUN \
   apk add --no-cache \
@@ -45,6 +45,7 @@ RUN \
     yaml && \
   apk add --no-cache --virtual=build-dependencies \
     build-base \
+    crane \
     git \
     grep \
     libffi-dev \
@@ -71,6 +72,8 @@ RUN \
     /tmp/manyfold.tar.gz -C \
     /app/www/ --strip-components=1 && \
   cd /app/www && \
+  RUBY_VERSION=$(cat .ruby-version) && \
+  crane export --platform linux/amd64 library/ruby:${RUBY_VERSION}-alpine${ALPINE_VERSION} - | tar -x -C / usr/local/ && \
   npm install -g corepack && \
   corepack enable yarn && \
   yarn install && \
