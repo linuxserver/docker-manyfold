@@ -8,8 +8,6 @@ ARG MANYFOLD_VERSION
 LABEL build_version="Linuxserver.io version:- ${VERSION} Build-date:- ${BUILD_DATE}"
 LABEL maintainer="thespad"
 
-ARG ALPINE_VERSION="3.24"
-
 ENV RAILS_ENV="production" \
     NODE_ENV="production" \
     RACK_ENV="production" \
@@ -73,6 +71,7 @@ RUN \
     /app/www/ --strip-components=1 && \
   cd /app/www && \
   RUBY_VERSION=$(cat .ruby-version) && \
+  ALPINE_VERSION=$(cat /etc/os-release | grep "PRETTY_NAME" | sed -E 's|.* v([0-9\.]*).*|\1|') && \
   crane export --platform linux/arm64 library/ruby:${RUBY_VERSION}-alpine${ALPINE_VERSION} - | tar -xv -C / usr/local/ && \
   npm install -g corepack && \
   corepack enable yarn && \
