@@ -19,7 +19,7 @@ activestorage                   8.1.4.1           gem
 activesupport                   8.1.4.1           gem                           
 acts-as-taggable-on             13.0.0            gem                           
 acts_as_favoritor               6.0.2             gem                           
-addressable                     2.9.1             gem                           
+addressable                     2.10.0            gem                           
 aes_key_wrap                    1.1.0             gem                           
 alembic-libs                    1.8.11-r0         apk                           
 aligned                         0.4.2             rust-crate                    
@@ -47,10 +47,10 @@ av-metrics                      0.9.1             rust-crate
 av-scenechange                  0.14.1            rust-crate                    
 av1-grain                       0.2.4             rust-crate                    
 aws-eventstream                 1.4.1             gem                           
-aws-partitions                  1.1305.0          gem                           
-aws-sdk-core                    3.268.0           gem                           
-aws-sdk-kms                     1.143.0           gem                           
-aws-sdk-s3                      1.242.0           gem                           
+aws-partitions                  1.1311.0          gem                           
+aws-sdk-core                    3.272.0           gem                           
+aws-sdk-kms                     1.145.0           gem                           
+aws-sdk-s3                      1.245.1           gem                           
 aws-sigv4                       1.12.1            gem                           
 base64                          0.2.0             gem                           
 base64                          0.3.0             gem                           
@@ -66,14 +66,14 @@ bitflags                        2.9.1             rust-crate
 bitstream-io                    4.2.0             rust-crate                    
 blosc                           1.21.6-r0         apk                           
 boost1.84-iostreams             1.84.0-r6         apk                           
-bootsnap                        1.26.1            gem                           
-brakeman                        8.1.0             gem                           
+bootsnap                        1.26.2            gem                           
+brakeman                        8.1.1             gem                           
 brotli-libs                     1.2.1-r0          apk                           
 browser                         6.2.0             gem                           
 builder                         3.3.0             gem                           
 bundler                         2.6.9             gem                           
 bundler                         4.0.14            gem                           
-bundler                         4.1.0             gem                           
+bundler                         4.1.1             gem                           
 busybox                         1.37.0-r31        apk                           
 busybox-binsh                   1.37.0-r31        apk                           
 c-ares                          1.34.9-r0         apk                           
@@ -93,7 +93,7 @@ cocooned                        3.0.1             gem
 colorchoice                     1.0.4             rust-crate                    
 concurrent-ruby                 1.3.8             gem                           
 concurrent_ruby                 UNKNOWN           java-archive                  
-connection_pool                 3.0.2             gem                           
+connection_pool                 3.0.3             gem                           
 console                         0.15.11           rust-crate                    
 content_disposition             1.0.0             gem                           
 core2                           0.4.0             rust-crate                    
@@ -154,14 +154,14 @@ faraday-multipart               1.2.0             gem
 faraday-net_http                3.4.4             gem                           
 fasp_client                     0.6.0             gem                           
 fcntl                           1.2.0             gem                           
-fedipub                         0.10.0            gem                           
-fedipub-moderation              0.5.0             gem                           
+fedipub                         0.11.2            gem                           
+fedipub-moderation              0.6.0             gem                           
 fern                            0.7.1             rust-crate                    
 ffi                             1.17.4            gem                           
 ffi-libarchive                  1.1.14            gem                           
-ffmpeg-libavcodec               9.0.2-r3          apk                           
-ffmpeg-libavutil                9.0.2-r3          apk                           
-ffmpeg-libswresample            9.0.2-r3          apk                           
+ffmpeg-libavcodec               9.1-r0            apk                           
+ffmpeg-libavutil                9.1-r0            apk                           
+ffmpeg-libswresample            9.1-r0            apk                           
 fftw-double-libs                3.3.11-r0         apk                           
 fiber-storage                   1.0.1             gem                           
 fiddle                          1.1.6             gem                           
@@ -182,7 +182,7 @@ gcompat                         1.1.0-r4          apk
 get_process_mem                 1.0.0             gem                           
 getoptlong                      0.2.1             gem                           
 getrandom                       0.3.3             rust-crate                    
-glib                            2.88.1-r1         apk                           
+glib                            2.88.4-r0         apk                           
 glob                            0.4.1             gem                           
 globalid                        1.4.0             gem                           
 gmp                             6.3.0-r4          apk                           
@@ -192,7 +192,7 @@ graphlient                      0.9.0             gem
 graphql                         2.6.11            gem                           
 graphql-client                  0.26.0            gem                           
 harfbuzz                        13.2.1-r0         apk                           
-hashie                          5.2.0             gem                           
+hashie                          6.0.0             gem                           
 hdf5                            1.14.4.2-r1       apk                           
 hdf5-hl                         1.14.4.2-r1       apk                           
 heck                            0.5.0             rust-crate                    
@@ -228,10 +228,10 @@ ivf                             0.1.4             rust-crate
 jbuilder                        2.15.1            gem                           
 jemalloc                        5.3.0-r6          apk                           
 jmespath                        1.6.2             gem                           
-job-iteration                   1.17.0            gem                           
+job-iteration                   1.18.1            gem                           
 jq                              1.8.2-r0          apk                           
+json                            2.21.2            gem                           
 json                            2.9.1             gem                           
-json                            3.1.0             gem                           
 json-canonicalization           1.0.0             gem                           
 json-jwt                        1.17.0            gem                           
 json-ld                         3.3.2             gem                           
@@ -242,12 +242,12 @@ kaminari                        1.2.2             gem
 kaminari-actionview             1.2.2             gem                           
 kaminari-activerecord           1.2.2             gem                           
 kaminari-core                   1.2.2             gem                           
-kramdown                        2.5.2             gem                           
+kramdown                        2.6.1             gem                           
 kramdown-parser-gfm             1.1.0             gem                           
 lab                             0.11.0            rust-crate                    
 lame-libs                       3.100-r5          apk                           
 lcms2                           2.19-r0           apk                           
-libSvtAv1Enc                    4.3.0-r0          apk                           
+libSvtAv1Enc                    4.3.1-r0          apk                           
 libapk                          3.0.9-r0          apk                           
 libarchive                      3.8.11-r0         apk                           
 libattr                         2.5.2-r2          apk                           
@@ -255,7 +255,7 @@ libblkid                        2.42.3-r1         apk
 libbsd                          0.12.2-r0         apk                           
 libbz2                          1.0.8-r6          apk                           
 libc                            0.2.172           rust-crate                    
-libcrypto3                      3.5.9-r0          apk                           
+libcrypto3                      3.5.9-r1          apk                           
 libcurl                         8.23.0-r0         apk                           
 libdav1d                        1.5.3-r0          apk                           
 libde265                        1.1.3-r0          apk                           
@@ -263,8 +263,8 @@ libdeflate                      1.25-r0           apk
 libdrm                          2.4.134-r0        apk                           
 libeconf                        0.8.3-r0          apk                           
 libelf                          0.195-r0          apk                           
-libexpat                        2.10.0-r0         apk                           
-libffi                          3.5.2-r1          apk                           
+libexpat                        2.11.0-r0         apk                           
+libffi                          3.8.2-r0          apk                           
 libgcc                          15.2.0-r5         apk                           
 libgomp                         15.2.0-r5         apk                           
 libharu                         2.4.6-r0          apk                           
@@ -296,7 +296,7 @@ libproc2                        4.0.6-r0          apk
 libpsl                          0.21.5-r3         apk                           
 libraqm                         0.10.2-r0         apk                           
 libsharpyuv                     1.6.0-r0          apk                           
-libssl3                         3.5.9-r0          apk                           
+libssl3                         3.5.9-r1          apk                           
 libstdc++                       15.2.0-r5         apk                           
 libsz                           1.1.6-r0          apk                           
 libtheora                       1.2.0-r1          apk                           
@@ -318,7 +318,7 @@ libxdmcp                        1.1.5-r1          apk
 libxext                         1.3.7-r0          apk                           
 libxfixes                       6.0.2-r0          apk                           
 libxft                          2.3.9-r0          apk                           
-libxml2                         2.13.9-r2         apk                           
+libxml2                         2.13.9-r5         apk                           
 libxrender                      0.9.13-r0         apk                           
 libxshmfence                    1.3.3-r0          apk                           
 libxxf86vm                      1.1.7-r0          apk                           
@@ -331,7 +331,7 @@ llvm22-libs                     22.1.3-r1         apk
 log                             0.4.27            rust-crate                    
 logger                          1.6.4             gem                           
 logger                          1.7.0             gem                           
-lograge                         0.15.1            gem                           
+lograge                         0.16.0            gem                           
 logstash-event                  1.2.02            gem                           
 loofah                          2.25.3            gem                           
 lz4-libs                        1.10.0-r1         apk                           
@@ -354,7 +354,6 @@ minimal-lexical                 0.2.1             rust-crate
 minitest                        5.25.4            gem                           
 minitest                        6.1.0             gem                           
 mittsu                          0.5.0             gem                           
-mittsu-3mf                      0.1.0             gem                           
 mittsu-mesh_analysis            0.1.0             gem                           
 msgpack                         1.8.7             gem                           
 multi_json                      1.21.2            gem                           
@@ -365,7 +364,7 @@ musl-utils                      1.2.6-r3          apk
 mutex_m                         0.3.0             gem           (+1 duplicate)  
 mysql2                          0.5.6             gem                           
 nanoid                          2.0.1             gem                           
-naturally                       2.3.0             gem                           
+naturally                       2.4.0             gem                           
 ncurses-terminfo-base           6.6_p20260516-r0  apk                           
 net-ftp                         0.3.8             gem                           
 net-http                        0.6.0             gem                           
@@ -395,7 +394,7 @@ num-rational                    0.4.2             rust-crate
 num-traits                      0.2.19            rust-crate                    
 numactl                         2.0.19-r0         apk                           
 observer                        0.1.2             gem                           
-omniauth                        2.3.1             gem                           
+omniauth                        2.4.2             gem                           
 omniauth_openid_connect         0.8.0             gem                           
 once_cell                       1.21.3            rust-crate                    
 onetbb                          2022.3.0-r1       apk                           
@@ -415,7 +414,7 @@ opus                            1.6.1-r0          apk
 orm_adapter                     0.5.0             gem                           
 ostruct                         0.6.1             gem                           
 ostruct                         0.6.3             gem                           
-pagy                            43.8.2            gem                           
+pagy                            43.8.5            gem                           
 paste                           1.0.15            rust-crate                    
 pastey                          0.1.0             rust-crate                    
 pathname                        0.4.0             gem                           
@@ -425,7 +424,7 @@ pcre2                           10.49-r0          apk
 pg                              1.7.0             gem                           
 pg_query                        6.2.5             gem                           
 pghero                          4.1.0             gem                           
-phlex                           2.4.1             gem                           
+phlex                           2.4.2             gem                           
 phlex-rails                     2.4.0             gem                           
 pkgconf                         2.5.1-r0          apk                           
 polyglot                        0.3.5             gem                           
@@ -450,16 +449,16 @@ pstore                          0.2.1             gem
 psych                           5.2.2             gem                           
 public_suffix                   7.0.5             gem                           
 pugixml                         1.15-r0           apk                           
-puma                            8.0.3             gem                           
+puma                            8.1.2             gem                           
 pundit                          2.5.2             gem                           
 quote                           1.0.40            rust-crate                    
 raabro                          1.4.0             gem                           
 racc                            1.8.1             gem           (+1 duplicate)  
-rack                            3.2.8             gem                           
+rack                            3.2.9             gem                           
 rack-contrib                    2.5.0             gem                           
 rack-cors                       3.0.0             gem                           
 rack-oauth2                     2.2.1             gem                           
-rack-protection                 4.2.1             gem                           
+rack-protection                 4.2.2             gem                           
 rack-proxy                      0.8.3             gem                           
 rack-session                    2.1.2             gem                           
 rack-test                       2.3.0             gem                           
@@ -499,7 +498,7 @@ request_store                   1.7.0             gem
 resolv                          0.7.2             gem                           
 resolv-replace                  0.1.1             gem                           
 responders                      3.2.1             gem                           
-reverse_markdown                3.0.2             gem                           
+reverse_markdown                3.1.0             gem                           
 rexml                           3.4.4             gem           (+1 duplicate)  
 rinda                           0.2.0             gem                           
 roda                            3.107.0           gem                           
@@ -512,9 +511,8 @@ rswag                           2.17.0            gem
 rswag-api                       2.17.0            gem                           
 rswag-specs                     2.17.0            gem                           
 rswag-ui                        2.17.0            gem                           
-ruby                            3.4.12            binary                        
+ruby                            3.4.13            binary                        
 ruby2_keywords                  0.0.5             gem                           
-rubyzip                         2.4.1             gem                           
 rustix                          1.0.7             rust-crate                    
 scan_fmt                        0.2.6             rust-crate                    
 scanelf                         1.3.9-r1          apk                           
@@ -613,5 +611,5 @@ zeitwerk                        2.8.3             gem
 zerocopy                        0.8.25            rust-crate                    
 zlib                            1.4-r0            apk                           
 zlib                            3.2.3             gem                           
-zstd-libs                       1.5.7-r2          apk                           
+zstd-libs                       1.6.0-r1          apk                           
 zxcvbn                          0.1.10            gem                           
