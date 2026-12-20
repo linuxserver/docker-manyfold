@@ -54,7 +54,8 @@ RUN \
     yaml-dev && \
   apk add --no-cache --repository=http://dl-cdn.alpinelinux.org/alpine/edge/main --repository=http://dl-cdn.alpinelinux.org/alpine/edge/community --repository=http://dl-cdn.alpinelinux.org/alpine/edge/testing \
     draco \
-    f3d && \
+    f3d \
+    llvm23-libs && \
   echo "**** install manyfold ****" && \
   mkdir -p /app/www && \
   if [ -z ${MANYFOLD_VERSION+x} ]; then \
