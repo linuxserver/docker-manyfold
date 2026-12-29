@@ -70,6 +70,7 @@ RUN \
   tar xf \
     /tmp/manyfold.tar.gz -C \
     /app/www/ --strip-components=1 && \
+  curl -sX GET "https://api.github.com/repos/manyfold3d/manyfold/releases" > /app/www/releases.json && \
   cd /app/www && \
   RUBY_VERSION=$(cat .ruby-version) && \
   ALPINE_VERSION=$(cat /etc/os-release | grep "PRETTY_NAME" | sed -E 's|.* v([0-9\.]*).*|\1|') && \
